@@ -1,0 +1,49 @@
+1. Problem Statement
+Given an array arr[] of size n, your task is to find the largest element present in the array and return it.
+2. Examples
+Example 1:
+
+Input:
+n = 5
+arr[] = {10, 20, 5, 40, 30}
+
+
+Output:
+40
+
+
+Explanation:
+
+The largest element in the given array is 40.
+
+Example 2:
+
+Input:
+n = 4
+arr[] = {15, 8, 25, 12}
+
+
+Output:
+25
+
+
+Explanation:
+
+The largest element in the given array is 25.
+3. Constraints
+- \(1 \leq n \leq 10^5\)
+- \(-10^9 \leq arr[i] \leq 10^9\)
+4. Java Solution
+class Solution {
+    public int largest(int[] arr) {
+        int max = arr[0];
+
+        for (int i = 1; i < arr.length; i++) {
+            if (arr[i] > max) {
+                max = arr[i];
+            }
+        }
+
+        return max;
+    }
+}
